@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AZFIR Group</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: rgb(255, 255, 255);
+    background: linear-gradient(135deg, #3b9d83, #74a63f, #3c93ac);
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    font-size: 40px; 
+    color: rgb(248, 248, 248);
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* SECTION */
+.section {
+    padding: 40px 15px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: rgba(2, 2, 2, 0.1);
+    padding: 20px;
+    border-radius: 15px;
+    width: 280px;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* CONTACT */
+.contact {
+    background: rgba(0,0,0,0.5);
+    padding: 30px;
+    text-align: center;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #00ffcc;
+    color: black;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    .card {
+        width: 90%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>AZFIR Group</h1>
+    <p>Assalom Aleykum Hush kelibsiz siz bilan ishlashdan mamnunmiz!
+      <p>Bizning xizmatlarimiz sizning biznesingizni rivojlantirishiga ishonamiz</p>
+    </p>
+</header>
+
+<section class="section">
+    <h2>Bizning xizmatlarimiz haqida batafsil ma’lumot</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Har bir mahsulot rasmi
+Nomi va qisqacha tavsifi va narxi</h3>
+            <p>Zamonaviy Logo va brending xizmatlari</p>
+        </div>
+        <div class="card">
+            <h3>Mijoz siz bilan tez bog‘lana olishi uchun:</h3>
+            <p>📞 Telefon raqam:
+              💬 Telegram:
+              📍 Manzil:
+              📧 Email:
+            </p>
+        </div>
+        <div class="card">
+            <h3>Maxsus takliflar</h3>
+            <p>🔥 20% chegirma
+              ⏳ chegirmaga ulgirib qoling shoshiling
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Сиз оладиган натижалар</h2>
+    <div class="cards">
+        <div class="card">
+            ⚡ Сотувларингиз сезиларли даражада тезлашади 
+            Клиентлар учун қулай ва осон фойдаланиш имконияти яратилади 
+        </div>
+        <div class="card">
+            💎 Бизнесингиз замон билан ҳамнафас бўлади
+            Рақобатчиларингиздан бир қадам олдинга чиқасиз
+        </div>
+        <div class="card">
+            📞 24/7 ишлайдиган онлайн дўкон ва энг самарали маркетинг қуролидир
+        </div>
+    </div>
+</section>
+
+<section class="contact">
+    <h2>Боғланиш</h2>
+    <p>📞 +998 99 167 10 10 Азизбек</p>
+    <p>📞 +998 50 071 48 02 Фирдавс</p>
+    <p>📍 Андижон шаҳар</p>
+
+    <a class="btn" href="tel:+998991671010">Қўнғироқ қилиш</a>
+</section>
+
+<div class="footer">
+    © 2026 AZFIR Har Doim Siz Bilan)
+</div>
+
+</body>
+</html>
